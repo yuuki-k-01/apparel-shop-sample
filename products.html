@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品一覧 - OUR BRAND</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ec_style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h1><a href="index.html">OUR BRAND</a></h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html#new-arrivals">新着アイテム</a></li>
+                <li><a href="products.html">商品一覧</a></li>
+                <li><a href="index.html#about">ブランドについて</a></li>
+                <li><a href="cart.html">カート (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+        <button class="menu-toggle" aria-label="メニュー">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+    <main class="ec-main">
+        <section class="section-padding">
+            <h2> 全商品ラインナップ </h2>
+            <div id="product-list" class="item-grid">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 OUR BRAND. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><img src="icon_instagram.png" alt="Instagram"></a>
+                <a href="#"><img src="icon_twitter.png" alt="Twitter"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="ec_common.js"></script>
+    <script src="products.js"></script>
+</body>
+
+</html>

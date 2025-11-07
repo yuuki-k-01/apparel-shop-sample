@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUR BRAND - [ブランド名]</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script-animation.js"></script>
+    <script src="ec_common.js"></script>
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h1><a href="index.html">OUR BRAND</a></h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#new-arrivals">新着アイテム</a></li>
+                <li><a href="#collection">コレクション</a></li>
+                <li><a href="#about">ブランドについて</a></li>
+                <li><a href="products.html">商品一覧</a></li>
+                <li><a href="cart.html">カート (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+        <button class="menu-toggle" aria-label="メニュー">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Timeless Style, Modern Comfort</h2>
+                <p>上質な素材と洗練されたデザインで、日常を豊かに彩る。</p>
+                <a href="products.html" class="btn">コレクションを見る</a>
+            </div>
+        </section>
+
+        <section id="new-arrivals" class="section-padding">
+            <h2> 新着アイテム </h2>
+            <div class="item-grid">
+                <div class="item-card">
+                    <img src="img/placeholder_item1.jpg.png" alt="アイテム1">
+                    <h3>プレミアムTシャツ</h3>
+                    <p>¥ 8,800</p>
+                    <a href="products.html">詳細を見る</a>
+                </div>
+                <div class="item-card">
+                    <img src="img/placeholder_item2.png" alt="アイテム2">
+                    <h3>スリムフィットデニム</h3>
+                    <p>¥ 15,400</p>
+                    <a href="products.html">詳細を見る</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="collection" class="section-padding dark-bg">
+            <h2>2025 Spring/Summer Collection</h2>
+            <p>自然からインスパイアされた、軽やかでエレガントなラインナップ。</p>
+            <a href="products.html" class="btn secondary-btn">全アイテムを見る</a>
+        </section>
+
+        <section id="about" class="section-padding">
+            <h2>ブランドについて</h2>
+            <p>「OUR BRAND」は、サステナブルな素材と職人技にこだわり、長く愛されるスタンダードウェアを提案します。</p>
+            <p>私たちは、ファッションが持つ喜びと、地球への責任の両立を目指しています。</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 OUR BRAND. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><img src="img/icon_instagram.png" alt="Instagram"></a>
+                <a href="#"><img src="img/icon_twitter.png" alt="Twitter"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
